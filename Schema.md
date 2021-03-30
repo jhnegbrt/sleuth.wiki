@@ -30,3 +30,13 @@
 | `users_id`     | integer   | not null, foreign key, indexed |
 | `workspace_id` | integer   | not null, foreign key, indexed |
 | `username`     | string    |                                |
+
+## `channel_dms`
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `channel`         | boolean   | not null                       |
+| `title`           | string    | not null                       |
+| `creator_id`      | integer   | not null, foreign key, indexed |
+| `created_at`      | date_time | not null                       |
+| `latest_activity` | date_time | not null                       |
