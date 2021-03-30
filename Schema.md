@@ -13,3 +13,10 @@
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null              |
 | `creator_id` | string    | not null, foreign key |
+
+## `users_workspaces`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `name`       | string    | not null              |
+| `creator_id` | string    | not null, foreign key |
