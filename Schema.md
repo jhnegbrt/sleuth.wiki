@@ -15,6 +15,7 @@
 | `content`           | string    | not null                       |
 | `sender_id`         | integer   | not null, foreign key, indexed |
 | `created_at`        | date_time | not null                       |
+| `channel_dms`       | integer   | not null, foreign key, indexed |
 
 ## `workspaces`
 | column name  | data type | details               |
