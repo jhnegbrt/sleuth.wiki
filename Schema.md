@@ -19,3 +19,4 @@
 |----------------|-----------|--------------------------------|
 | `users_id`     | integer   | not null, foreign key, indexed |
 | `workspace_id` | integer   | not null, foreign key, indexed |
+| `username`     | string    |                                |
