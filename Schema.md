@@ -7,6 +7,15 @@
 | `password_digest` | string    | not_null              |
 | `session_token`   | string    | not_null              |
 
+## `messages`
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, primary key          |
+| `parent_comment_id` | integer   |                                |
+| `content`           | string    | not null                       |
+| `sender_id`         | integer   | not null, foreign key, indexed |
+| `created_at`        | date_time | not null                       |
+
 ## `workspaces`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
