@@ -15,8 +15,7 @@
 | `creator_id` | string    | not null, foreign key |
 
 ## `users_workspaces`
-| column name  | data type | details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `name`       | string    | not null              |
-| `creator_id` | string    | not null, foreign key |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `users_id`     | integer   | not null, foreign key, indexed |
+| `workspace_id` | integer   | not null, foreign key, indexed |
