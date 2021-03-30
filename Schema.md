@@ -12,7 +12,7 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null              |
-| `creator_id` | string    | not null, foreign key |
+| `creator_id` | integer   | not null, foreign key |
 
 ## `users_workspace`
 | column name    | data type | details                        |
