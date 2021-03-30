@@ -7,7 +7,7 @@
 | `password_digest` | string    | not_null              |
 | `session_token`   | string    | not_null              |
 
-## `workspaces'
+## `workspaces`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
