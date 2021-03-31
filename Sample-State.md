@@ -45,7 +45,6 @@
         channelDmsId: 1,
       }
     }
-    }
   }
   session: {
     currentUser: 1,
