@@ -55,12 +55,12 @@
     userModal: true,
   }
   errors: {
-		userErrors: [],
-		sessionErrors: [],
+    userErrors: [],
+    sessionErrors: [],
     workspaceErrors: [],
     channelDmErrors: [],
-		messageErrors: []
-	}
+    messageErrors: []
+   }
 }
 
 ```
