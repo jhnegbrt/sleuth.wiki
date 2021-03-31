@@ -8,7 +8,7 @@
         parentCommentId: 2,
         conent: "this is a message",
         senderId: 1,
-        createdAt: "insert date_time"
+        createdAt: "insert date_time",
         channelDmsId: 1
       }
     },
