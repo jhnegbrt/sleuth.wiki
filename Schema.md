@@ -33,7 +33,7 @@
 | `users_id`     | integer   | not null, `foreign key`, indexed |
 | `workspace_id` | integer   | not null, `foreign key`, indexed |
 | `username`     | string    |                                  |
-* `users_id references `users`
+* `users_id` references `users`
 * `workspace_id` references `workspace`
 
 ## `channel_dms`
