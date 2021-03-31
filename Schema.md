@@ -40,3 +40,9 @@
 | `creator_id`      | integer   | not null, foreign key, indexed |
 | `created_at`      | date_time | not null                       |
 | `latest_activity` | date_time | not null                       |
+
+## `users_channel_dms`
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `users_id`      | integer   | not null, foreign key, indexed |
+| `channel_dm_id` | integer   | not null, foreign key, indexed |
