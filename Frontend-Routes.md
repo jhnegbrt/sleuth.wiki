@@ -23,7 +23,7 @@
 
 * `/workspaces/:workspaceId/channelDms/messages`
   * WorkspacesChannelDmsMessagesIndex
-    *WorkspacesChannelDmsMessagesIndexItem
+    * WorkspacesChannelDmsMessagesIndexItem
 
 * `/workspaces/:workspaceId/channelDms/messages/new`
   * WorkspacesChannelDmsMessagesForm
