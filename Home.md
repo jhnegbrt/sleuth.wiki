@@ -5,3 +5,4 @@ Welcome to the pp_slack_clone wiki!
 
 * [Schema](https://github.com/jhnegbrt/pp_slack_clone/wiki/Schema)
 * [MVP's](https://github.com/jhnegbrt/pp_slack_clone/wiki/MVP's)
+*[Sample State](https://github.com/jhnegbrt/pp_slack_clone/wiki/Sample-State)
