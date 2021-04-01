@@ -1,14 +1,19 @@
 * `/`
   * splash
 * `/signIn`
-  * sign-in
+  * SessionForm
 * `/signUp`
-  * sign-up
-* `/usersWorkspaces`
-  * workspaces
-
-* `/usersChannelDms`
-  * channelDms
+  * SessionForm
+* `/workspaces`
+  * WorkspaceIndex
+    * WorkspaceIndexItem
+* `/workspaces/new`
+  * WorkspaceForm
+* `/channelDms`
+  * ChannelDmsIndex
+    * ChannelDmsIndexItem
+* `/channelDms/new`
+  * ChannelDmsForm
 
 * `/usersChannelDms/threadId
   * thread
