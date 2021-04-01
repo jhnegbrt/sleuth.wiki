@@ -14,12 +14,19 @@
 * `/workspaces/new`
   * WorkspaceForm
 
-* `/channelDms`
-  * ChannelDmsIndex
+* `/workspaces/:workspaceId/channelDms`
+  * WorkspacesChannelDmsIndex
     * ChannelDmsIndexItem
 
-* `/channelDms/new`
-  * ChannelDmsForm
+* `workspaces/:workspaceId/channelDms/new`
+  * WorkspacesChannelDmsForm
+
+* `workspaces/:workspaceId/channelDms/messages`
+  * WorkspacesChannelDmsMessagesIndex
+    *WorkspacesChannelDmsMessagesIndexItem
+
+* `workspaces/:workspaceId/channelDms/messages/new`
+  * WorkspacesChannelDmsMessagesForm
 
 * `/workspaces/:workspaceId/users`
   * WorkspaceUsersIndex
