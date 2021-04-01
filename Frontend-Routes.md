@@ -20,3 +20,9 @@
 
 * `/channelDms/new`
   * ChannelDmsForm
+
+* `/workspaces/:workspaceId/users`
+  * WorkspaceUsersIndex
+
+* `/workspaces/:workspaceId/users/:userId`
+  * WorkspaceUsersShow
