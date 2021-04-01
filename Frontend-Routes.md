@@ -10,29 +10,29 @@
 * `/signUp`
   * SessionForm
 
-* `/workspaces`
+* `/users/:userId/workspaces`
   * WorkspaceIndex
     * WorkspaceIndexItem
 
 * `/workspaces/new`
   * WorkspaceForm
 
-* `/workspaces/:workspaceId/channelDms`
+* `/users/:userId/workspaces/:workspaceId/channelDms`
   * WorkspacesChannelDmsIndex
     * ChannelDmsIndexItem
 
-* `/workspaces/:workspaceId/channelDms/new`
+* `/users/:userId/workspaces/:workspaceId/channelDms/new`
   * WorkspacesChannelDmsForm
 
-* `/workspaces/:workspaceId/channelDms/messages`
+* `/users/:userId/workspaces/:workspaceId/channelDms/messages`
   * WorkspacesChannelDmsMessagesIndex
     * WorkspacesChannelDmsMessagesIndexItem
 
-* `/workspaces/:workspaceId/channelDms/messages/new`
+* `/users/:userId/workspaces/:workspaceId/channelDms/messages/new`
   * WorkspacesChannelDmsMessagesForm
 
-* `/workspaces/:workspaceId/users`
+* `/users/:userId/workspaces/:workspaceId/users`
   * WorkspaceUsersIndex
 
-* `/workspaces/:workspaceId/users/:userId`
+* `/users/:userId/workspaces/:workspaceId/users/:userId`
   * WorkspaceUsersShow
