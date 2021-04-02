@@ -15,8 +15,7 @@
     users: {
       1: {
         id: 1,
-        sessionToken: "sessiontokenstring",
-        email: "xx@xx.com",
+        email: "xx@xx.com"
       }
     workspaces: {
       1: {
