@@ -1,3 +1,5 @@
+# Slack Clone with updated UI!
+
 ## 1. Hosting on Heroku (04/05/2021)
 ## 2. New user creation, login and Workspace creation (2 days)
 * Users can sign up and sign in
