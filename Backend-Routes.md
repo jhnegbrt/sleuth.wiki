@@ -8,7 +8,7 @@
 
 ### `session`
 * `POST /api/session` - log in
-* `DELETE /api/session` - sign up
+* `DELETE /api/session` - log out
 
 ### `messages`
 * `GET /api/messages` - returns relevant messages (filtered by `data`/`params`)
