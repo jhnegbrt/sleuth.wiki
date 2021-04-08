@@ -1,5 +1,9 @@
 Welcome to the pp_slack_clone wiki!
 
+A slack clone with Sleuth functionality!
+
+Check it out [here!](https://sleuth-jwe.herokuapp.com/#/)
+
 
 # Slack Clone Design Documents
 
