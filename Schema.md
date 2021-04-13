@@ -41,10 +41,11 @@
 |-------------------|-----------|----------------------------------|
 | `id`              | integer   | not null, primary key            |
 | `channel`         | boolean   | not null                         |
+| `private`         | boolean   | not null                         |
 | `title`           | string    | not null                         |
 | `creator_id`      | integer   | not null, `foreign key`, indexed |
 | `created_at`      | date_time | not null                         |
-| `latest_activity` | date_time | not null                         |  
+| `updated_at`      | date_time | not null                         |  
 * `creator_id` references `users`
 
 ## `users_channel_dms`
